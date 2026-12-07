@@ -139,7 +139,18 @@ export function Footer({ content }: { content: SiteContent }) {
           <p>
             © {new Date().getFullYear()} {content.companyName}. All rights reserved.
           </p>
-          <div className="flex items-center gap-4">
+          <div className="flex flex-wrap items-center gap-4">
+            <span>
+              Crafted by{" "}
+              <a
+                href="https://raylancer.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#F5A900] hover:underline font-medium"
+              >
+                Raylancer Services
+              </a>
+            </span>
             <Link href="/sitemap.xml" className="hover:text-white">
               XML Sitemap
             </Link>
