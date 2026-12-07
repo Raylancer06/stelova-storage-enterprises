@@ -19,7 +19,7 @@ export const SEED_PRODUCTS: Product[] = [
       "Modular vertical racking engineered to maximize warehouse cubic capacity and streamline inventory access.",
     description:
       "STELOVA Warehouse Racks are engineered for systematic, high-density storage across distribution centers, manufacturing plants, and logistics hubs. Designed with precision-formed steel uprights and adjustable horizontal beams, each bay is tailored to your facility's aisle width, ceiling clearance, and material handling equipment.",
-    images: ["/images/warehouse-rack.jpg", "/images/hero-warehouse.jpg"],
+    images: ["/images/real-warehouse-racking.jpg", "/images/warehouse-rack.jpg"],
     features: [
       "Precision-formed steel uprights for consistent structural alignment",
       "Adjustable beam elevations to accommodate varying SKU heights",
@@ -55,7 +55,7 @@ export const SEED_PRODUCTS: Product[] = [
       "Selective and high-density pallet racking systems built for direct forklift accessibility and safe multi-level pallet storage.",
     description:
       "STELOVA Pallet Racks provide 100% selectivity for palletized loads across multiple vertical levels. Built to withstand continuous forklift operations, these racks improve inventory rotation (FIFO/LIFO) while keeping aisles clear and warehouse workflows organized.",
-    images: ["/images/pallet-rack.jpg", "/images/hero-warehouse.jpg"],
+    images: ["/images/pallet-rack.jpg", "/images/real-pallet-frames.jpg"],
     features: [
       "Direct access to every stored pallet without shifting adjacent loads",
       "Heavy-gauge box beams with safety locking pins",
@@ -90,7 +90,7 @@ export const SEED_PRODUCTS: Product[] = [
       "Reinforced structural steel racking designed for high-load industrial components, dies, machinery parts, and bulk cartons.",
     description:
       "Built for demanding manufacturing floors and heavy engineering facilities, STELOVA Heavy Duty Racks deliver dependable load-bearing stability for bulky, dense, or high-weight stock. Each unit is configured around your load distribution and handling workflow.",
-    images: ["/images/heavy-duty-rack.jpg", "/images/pallet-rack.jpg"],
+    images: ["/images/real-heavy-duty-rack.jpg", "/images/heavy-duty-rack.jpg"],
     features: [
       "Reinforced upright columns and heavy-duty load beams",
       "Available with steel decking panels, GI gratings, or timber decks",
@@ -191,7 +191,7 @@ export const SEED_PRODUCTS: Product[] = [
       "Clean, modular steel shelving units ideal for hand-loaded cartons, spare parts bins, archives, and retail backrooms.",
     description:
       "STELOVA Shelving Racks offer an economical, space-efficient solution for light-to-medium duty manual storage. Designed for quick assembly and effortless shelf height adjustments, they keep small parts, boxes, and documents neatly categorized.",
-    images: ["/images/shelving-rack.jpg"],
+    images: ["/images/shelving-rack.jpg", "/images/real-library-shelving.jpg"],
     features: [
       "Smooth steel shelves with reinforced underside stiffeners",
       "Quick-adjust shelf levels for changing inventory profiles",
@@ -258,7 +258,7 @@ export const SEED_PRODUCTS: Product[] = [
       "All-purpose steel storage racks engineered for commercial, industrial, and institutional organization.",
     description:
       "STELOVA Storage Racks are tailored to bring order and accessibility to any stockroom or facility. Available across light, medium, and heavy-duty configurations, each system is built for durability and clean visual presentation.",
-    images: ["/images/storage-rack.jpg", "/images/hero-warehouse.jpg"],
+    images: ["/images/real-library-shelving.jpg", "/images/storage-rack.jpg"],
     features: [
       "Available in light, medium, and heavy-duty variants",
       "Clean industrial aesthetic with durable powder coat",
@@ -291,7 +291,7 @@ export const SEED_PRODUCTS: Product[] = [
       "Bolt-together multi-tier structural steel mezzanine platforms that double usable floor area without building expansion.",
     description:
       "STELOVA Modular Mezzanine Floors unlock unused vertical overhead space inside existing warehouses and factories. Engineered as freestanding, bolt-together structural steel platforms, they can be dismantled, expanded, or relocated without permanent civil alterations.",
-    images: ["/images/mezzanine-floor.jpg", "/images/hero-warehouse.jpg"],
+    images: ["/images/real-mezzanine-dual.jpg", "/images/real-mezzanine-stairs.jpg", "/images/mezzanine-floor.jpg"],
     features: [
       "Freestanding bolt-together steel structure—no major civil work required",
       "Doubles or triples usable operational floor space within existing height",
@@ -325,7 +325,7 @@ export const SEED_PRODUCTS: Product[] = [
       "Custom-engineered industrial mezzanine platforms for heavy storage, packing stations, and elevated factory workspaces.",
     description:
       "STELOVA Mezzanine Floors are custom-designed around your building's column grid, clear height, and operational workflow. Whether creating elevated storage decks or additional workspace, our structural engineers ensure safe, rigid performance.",
-    images: ["/images/mezzanine-platform.jpg"],
+    images: ["/images/real-mezzanine-white.jpg", "/images/mezzanine-platform.jpg"],
     features: [
       "Custom column spacing to preserve unobstructed ground-floor workflows",
       "High-load structural beams and bracing",
@@ -392,7 +392,7 @@ export const SEED_PRODUCTS: Product[] = [
       "High-density mobile shelving on floor tracks that eliminates fixed aisles and maximizes archive and parts storage.",
     description:
       "STELOVA Mobile Compactors mount precision shelving carriages onto floor-level steel rails, allowing multiple rows to compact together and open a single working aisle wherever needed. Ideal for organizations seeking maximum storage capacity in limited floor space.",
-    images: ["/images/mobile-compactor.jpg"],
+    images: ["/images/real-compactor-blue.jpg", "/images/real-compactor-grey.jpg", "/images/mobile-compactor.jpg"],
     features: [
       "Up to double the storage capacity compared to static shelving",
       "Smooth mechanical hand-wheel drive for effortless carriage movement",
@@ -664,7 +664,7 @@ export const SEED_CONTENT: SiteContent = {
   aboutHeadline: "Precision Steel Storage Engineering for Modern Warehouses & Industry",
   aboutDescription:
     "STELOVA Storage Enterprises delivers reliable, space-optimizing industrial storage infrastructure. From selective pallet racking and multi-tier mezzanine floors to slotted angle shelving and industrial cable trays, every system is engineered around your facility's load requirements, workflow, and safety standards.",
-  phonePrimary: "+91-9891648934",
+  phonePrimary: "+91-9810648934",
   phoneSecondary: "+91-9891513386",
   email: "stelovastorageenterprises2711@gmail.com",
   whatsappNumber: "919891513386",
@@ -722,7 +722,7 @@ export const SEED_CONTENT: SiteContent = {
         "Safety yellow load beams for high-visibility forklift alignment",
         "Anchor-bolted floorplates with end-of-aisle column guards",
       ],
-      image: "/images/hero-warehouse.jpg",
+      image: "/images/real-pallet-frames.jpg",
     },
     {
       id: "proj-2",
@@ -737,7 +737,7 @@ export const SEED_CONTENT: SiteContent = {
         "Integrated access staircase and pallet loading gate",
         "Organized multi-level spare parts shelving on upper tier",
       ],
-      image: "/images/mezzanine-floor.jpg",
+      image: "/images/real-mezzanine-stairs.jpg",
     },
     {
       id: "proj-3",
@@ -752,7 +752,7 @@ export const SEED_CONTENT: SiteContent = {
         "Adjustable cantilever arms with end-stoppers",
         "Clear segregation of material grades and diameters",
       ],
-      image: "/images/cantilever-rack.jpg",
+      image: "/images/real-mezzanine-dual.jpg",
     },
     {
       id: "proj-4",
@@ -767,7 +767,7 @@ export const SEED_CONTENT: SiteContent = {
         "Ventilated GI cable trays for clean power and data separation",
         "Powder-coated office almirahs and filing cabinets for admin wing",
       ],
-      image: "/images/mobile-compactor.jpg",
+      image: "/images/real-compactor-blue.jpg",
     },
   ],
   testimonials: [
