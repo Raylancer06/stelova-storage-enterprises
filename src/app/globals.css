@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+:root {
+  --font-manrope: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-inter: "Inter", system-ui, -apple-system, sans-serif;
+  --stelova-navy: #102C59;
+  --stelova-navy-dark: #0A1E3F;
+  --stelova-navy-light: #1B3F7A;
+  --stelova-yellow: #F5A900;
+  --stelova-yellow-hover: #DC9700;
+  --stelova-bg: #F3F5F8;
+  --stelova-text: #202938;
+  --stelova-muted: #526075;
+  --stelova-border: #DDE3EC;
+  --stelova-white: #FFFFFF;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--stelova-bg);
+  color: var(--stelova-text);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6, .font-heading {
+  font-family: var(--font-manrope), system-ui, -apple-system, sans-serif;
+}
+
+/* Precision engineering grid background utility */
+.bg-engineering-grid {
+  background-image:
+    linear-gradient(to right, rgba(16, 44, 89, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(16, 44, 89, 0.045) 1px, transparent 1px);
+  background-size: 36px 36px;
+}
+
+.bg-engineering-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #E8ECF2;
+}
+::-webkit-scrollbar-thumb {
+  background: #102C59;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #1B3F7A;
+}

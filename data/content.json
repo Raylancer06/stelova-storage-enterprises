@@ -1,0 +1,124 @@
+{
+  "companyName": "STELOVA Storage Enterprises",
+  "tagline": "Smart Storage. Strong Solutions.",
+  "heroHeadline": "Engineered Industrial Storage Systems Built for High-Density Performance",
+  "heroSubheadline": "STELOVA Storage Enterprises designs, manufactures, and supplies heavy-duty warehouse racking, modular mezzanine floors, mobile compactors, cable trays, and steel office storage tailored to your facility.",
+  "aboutHeadline": "Precision Steel Storage Engineering for Modern Warehouses & Industry",
+  "aboutDescription": "STELOVA Storage Enterprises delivers reliable, space-optimizing industrial storage infrastructure. From selective pallet racking and multi-tier mezzanine floors to slotted angle shelving and industrial cable trays, every system is engineered around your facility's load requirements, workflow, and safety standards.",
+  "phonePrimary": "+91-8077353177",
+  "phoneSecondary": "+91-7988876766",
+  "email": "info@stelovastorage.com",
+  "whatsappNumber": "918077353177",
+  "address": "Industrial Storage & Engineering Hub, Sonipat / NCR, Haryana – 131402, India",
+  "workingHours": "Mon – Sat: 9:00 AM – 6:30 PM",
+  "faqs": [
+    {
+      "id": "faq-1",
+      "question": "What are Pallet Racks used for in a warehouse?",
+      "answer": "Pallet racks are engineered to store palletized goods horizontally across multiple vertical levels. They maximize overhead warehouse cube space, protect inventory from floor damage, and allow direct forklift accessibility for faster loading and picking."
+    },
+    {
+      "id": "faq-2",
+      "question": "Are STELOVA storage racks customizable to our facility dimensions?",
+      "answer": "Yes. Every racking and mezzanine system is customized to your facility's floorplan, ceiling height, aisle width, pallet or carton dimensions, and required load capacity per level."
+    },
+    {
+      "id": "faq-3",
+      "question": "How does a Modular Mezzanine Floor increase storage space?",
+      "answer": "A modular mezzanine floor utilizes unused vertical height inside your existing warehouse or factory to create a freestanding second or third structural level—effectively doubling usable floor area without the cost of civil construction or relocation."
+    },
+    {
+      "id": "faq-4",
+      "question": "Are your racking systems easy to install and relocate?",
+      "answer": "Yes. Our modular bolted and interlocking designs allow straightforward on-site assembly, future beam-level adjustments, and safe dismantling and relocation if your facility expands or moves."
+    },
+    {
+      "id": "faq-5",
+      "question": "How do I choose between Slotted Angle Racks and Heavy Duty Racks?",
+      "answer": "Slotted angle racks are ideal for light-to-medium hand-loaded cartons, spare parts bins, and archive files. Heavy duty racks and pallet racks are built for high-load industrial components, machinery dies, and forklift-handled pallets."
+    },
+    {
+      "id": "faq-6",
+      "question": "Do you supply Cable Trays in both GI and Mild Steel?",
+      "answer": "Yes. We supply Perforated, Ladder Type, and Electrical Cable Trays in Galvanized Iron (GI) and Mild Steel (MS) with matching bends, tees, couplers, and mounting accessories."
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "High-Bay Selective Pallet Racking Installation",
+      "sector": "3PL & Logistics Distribution",
+      "location": "NCR Industrial Corridor",
+      "systemInstalled": "Selective Pallet Rack & Upright Protection",
+      "summary": "Multi-aisle selective pallet racking layout engineered for high-throughput forklift operations and clear FIFO inventory flow.",
+      "highlights": [
+        "Full vertical bay utilization up to warehouse clear height",
+        "Safety yellow load beams for high-visibility forklift alignment",
+        "Anchor-bolted floorplates with end-of-aisle column guards"
+      ],
+      "image": "/images/hero-warehouse.jpg"
+    },
+    {
+      "id": "proj-2",
+      "title": "Two-Tier Modular Mezzanine & Shelving Integration",
+      "sector": "Automotive & Spare Parts",
+      "location": "Haryana Manufacturing Belt",
+      "systemInstalled": "Modular Mezzanine Floor + Slotted Angle Shelving",
+      "summary": "Freestanding structural steel mezzanine platform doubling usable SKU picking space above ground-floor packing bays.",
+      "highlights": [
+        "Bolt-together structural steel deck with safety handrails",
+        "Integrated access staircase and pallet loading gate",
+        "Organized multi-level spare parts shelving on upper tier"
+      ],
+      "image": "/images/mezzanine-floor.jpg"
+    },
+    {
+      "id": "proj-3",
+      "title": "Cantilever Pipe & Bar Storage Yard",
+      "sector": "Engineering & Metal Fabrication",
+      "location": "Industrial Estate, North India",
+      "systemInstalled": "Double-Sided Heavy Duty Cantilever Rack",
+      "summary": "Open-front cantilever racking towers designed for safe, organized storage of long steel tubes, sections, and bar bundles.",
+      "highlights": [
+        "Unobstructed front access for forklift loading",
+        "Adjustable cantilever arms with end-stoppers",
+        "Clear segregation of material grades and diameters"
+      ],
+      "image": "/images/cantilever-rack.jpg"
+    },
+    {
+      "id": "proj-4",
+      "title": "High-Density Archive & Overhead Cable Management",
+      "sector": "Corporate & Industrial Plant",
+      "location": "Delhi NCR",
+      "systemInstalled": "Mobile Compactor + GI Ladder & Perforated Cable Trays",
+      "summary": "Combined space-saving mobile compactor archive installation and overhead GI cable tray routing for plant utilities.",
+      "highlights": [
+        "Track-mounted mobile compactors maximizing archive capacity",
+        "Ventilated GI cable trays for clean power and data separation",
+        "Powder-coated office almirahs and filing cabinets for admin wing"
+      ],
+      "image": "/images/mobile-compactor.jpg"
+    }
+  ],
+  "testimonials": [
+    {
+      "id": "test-1",
+      "sector": "Logistics & Warehousing Operations",
+      "role": "Warehouse Operations Manager",
+      "quote": "Transitioning to selective pallet racking helped us organize our floor aisles cleanly and cut forklift retrieval delays across daily dispatches."
+    },
+    {
+      "id": "test-2",
+      "sector": "Automotive Component Manufacturing",
+      "role": "Plant Facility Head",
+      "quote": "The modular mezzanine floor allowed us to add a dedicated spare parts picking level within our existing shed without disrupting ground production."
+    },
+    {
+      "id": "test-3",
+      "sector": "Electrical & MEP Contracting",
+      "role": "Project Engineer",
+      "quote": "Consistent fabrication quality across GI perforated and ladder cable trays made overhead installation straightforward and clean on site."
+    }
+  ]
+}
