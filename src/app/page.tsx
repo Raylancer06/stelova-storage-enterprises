@@ -30,7 +30,7 @@ const CATEGORY_CARDS = [
     title: "Warehouse & Pallet Racks",
     description:
       "Selective pallet racks, heavy-duty bays, and industrial racking built for forklift efficiency.",
-    image: "/images/pallet-rack.jpg",
+    image: "/images/warehouse-rack.jpg",
     href: "/products?category=Warehouse+%26+Pallet+Racks",
     span: "lg:col-span-2",
   },
@@ -38,7 +38,7 @@ const CATEGORY_CARDS = [
     title: "Shelving & Slotted Angle Racks",
     description:
       "Modular slotted angle and steel shelving systems for spare parts, cartons, and stockrooms.",
-    image: "/images/shelving-rack.jpg",
+    image: "/images/slotted-angle-rack.jpg",
     href: "/products?category=Shelving+%26+Slotted+Angle+Racks",
     span: "lg:col-span-1",
   },
@@ -46,7 +46,7 @@ const CATEGORY_CARDS = [
     title: "Mezzanine Floors",
     description:
       "Freestanding modular structural steel platforms that double usable warehouse floor area.",
-    image: "/images/mezzanine-floor.jpg",
+    image: "/images/mezzanine-platform.jpg",
     href: "/products?category=Mezzanine+Floors",
     span: "lg:col-span-1",
   },
@@ -54,7 +54,7 @@ const CATEGORY_CARDS = [
     title: "Specialized Storage",
     description:
       "Cantilever racks for long pipes and bars, plus high-density mobile compactors on rails.",
-    image: "/images/cantilever-rack.jpg",
+    image: "/images/mobile-compactor.jpg",
     href: "/products?category=Specialized+Storage",
     span: "lg:col-span-2",
   },
@@ -62,7 +62,7 @@ const CATEGORY_CARDS = [
     title: "Office Storage",
     description:
       "Powder-coated steel office almirahs and telescopic vertical filing cabinets for secure records.",
-    image: "/images/office-storage.jpg",
+    image: "/images/filing-cabinet.jpg",
     href: "/products?category=Office+Storage",
     span: "lg:col-span-1",
   },
@@ -70,7 +70,7 @@ const CATEGORY_CARDS = [
     title: "Cable Trays",
     description:
       "GI, Mild Steel, Perforated, and Ladder Type electrical cable trays for industrial plants.",
-    image: "/images/cable-tray.jpg",
+    image: "/images/gi-cable-tray.jpg",
     href: "/products?category=Cable+Trays",
     span: "lg:col-span-2",
   },

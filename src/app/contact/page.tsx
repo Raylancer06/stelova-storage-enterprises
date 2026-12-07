@@ -97,8 +97,8 @@ export default async function ContactPage() {
             {/* Embedded Map */}
             <div className="bg-white border border-[#DDE3EC] p-2">
               <iframe
-                title="STELOVA Location Map"
-                src="https://www.openstreetmap.org/export/embed.html?bbox=76.85%2C28.82%2C77.05%2C28.94&layer=mapnik"
+                title="STELOVA Location Map - Sultanpuri Industrial Area, New Delhi"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=77.045%2C28.685%2C77.085%2C28.715&layer=mapnik"
                 className="w-full h-64 border-0"
                 loading="lazy"
               />

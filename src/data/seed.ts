@@ -19,7 +19,7 @@ export const SEED_PRODUCTS: Product[] = [
       "Modular vertical racking engineered to maximize warehouse cubic capacity and streamline inventory access.",
     description:
       "STELOVA Warehouse Racks are engineered for systematic, high-density storage across distribution centers, manufacturing plants, and logistics hubs. Designed with precision-formed steel uprights and adjustable horizontal beams, each bay is tailored to your facility's aisle width, ceiling clearance, and material handling equipment.",
-    images: ["/images/pallet-rack.jpg", "/images/hero-warehouse.jpg"],
+    images: ["/images/warehouse-rack.jpg", "/images/hero-warehouse.jpg"],
     features: [
       "Precision-formed steel uprights for consistent structural alignment",
       "Adjustable beam elevations to accommodate varying SKU heights",
@@ -90,7 +90,7 @@ export const SEED_PRODUCTS: Product[] = [
       "Reinforced structural steel racking designed for high-load industrial components, dies, machinery parts, and bulk cartons.",
     description:
       "Built for demanding manufacturing floors and heavy engineering facilities, STELOVA Heavy Duty Racks deliver dependable load-bearing stability for bulky, dense, or high-weight stock. Each unit is configured around your load distribution and handling workflow.",
-    images: ["/images/hero-warehouse.jpg", "/images/pallet-rack.jpg"],
+    images: ["/images/heavy-duty-rack.jpg", "/images/pallet-rack.jpg"],
     features: [
       "Reinforced upright columns and heavy-duty load beams",
       "Available with steel decking panels, GI gratings, or timber decks",
@@ -125,7 +125,7 @@ export const SEED_PRODUCTS: Product[] = [
       "Versatile multi-bay storage racking tailored for mixed SKU warehouses, carton picking, and organized stockroom layouts.",
     description:
       "STELOVA Warehouse Storage Racks bridge the gap between manual carton picking and bulk pallet storage. With configurable shelf depths and beam levels, they enable fast order picking and clear visual inventory control.",
-    images: ["/images/hero-warehouse.jpg", "/images/shelving-rack.jpg"],
+    images: ["/images/warehouse-storage-rack.jpg", "/images/shelving-rack.jpg"],
     features: [
       "Flexible bay configurations for mixed SKU sizes",
       "Clean, snag-free edges for safe manual picking",
@@ -158,7 +158,7 @@ export const SEED_PRODUCTS: Product[] = [
       "Custom-built industrial racking systems engineered for factory production lines, tool cribs, and raw material staging.",
     description:
       "STELOVA Industrial Racks are designed to integrate directly into active manufacturing environments. Whether staging work-in-progress assemblies or organizing heavy spare parts, our racking systems support lean, safe plant operations.",
-    images: ["/images/pallet-rack.jpg", "/images/hero-warehouse.jpg"],
+    images: ["/images/industrial-rack.jpg", "/images/hero-warehouse.jpg"],
     features: [
       "Engineered for high-traffic factory and plant environments",
       "Customizable shelf spacing, depth, and upright heights",
@@ -225,7 +225,7 @@ export const SEED_PRODUCTS: Product[] = [
       "Classic, adaptable slotted angle steel shelving for cost-effective, reconfigurable light-to-medium storage.",
     description:
       "STELOVA Slotted Angle Racks remain one of the most versatile storage systems for workshops, stockrooms, and commercial facilities. Precision-punched angle uprights allow shelves to be positioned at exact intervals and easily reconfigured or dismantled when relocating.",
-    images: ["/images/shelving-rack.jpg"],
+    images: ["/images/slotted-angle-rack.jpg"],
     features: [
       "Precision-punched slotted angle uprights for flexible shelf spacing",
       "Corner gusset plates for rigid, wobble-free framing",
@@ -258,7 +258,7 @@ export const SEED_PRODUCTS: Product[] = [
       "All-purpose steel storage racks engineered for commercial, industrial, and institutional organization.",
     description:
       "STELOVA Storage Racks are tailored to bring order and accessibility to any stockroom or facility. Available across light, medium, and heavy-duty configurations, each system is built for durability and clean visual presentation.",
-    images: ["/images/shelving-rack.jpg", "/images/hero-warehouse.jpg"],
+    images: ["/images/storage-rack.jpg", "/images/hero-warehouse.jpg"],
     features: [
       "Available in light, medium, and heavy-duty variants",
       "Clean industrial aesthetic with durable powder coat",
@@ -325,7 +325,7 @@ export const SEED_PRODUCTS: Product[] = [
       "Custom-engineered industrial mezzanine platforms for heavy storage, packing stations, and elevated factory workspaces.",
     description:
       "STELOVA Mezzanine Floors are custom-designed around your building's column grid, clear height, and operational workflow. Whether creating elevated storage decks or additional workspace, our structural engineers ensure safe, rigid performance.",
-    images: ["/images/mezzanine-floor.jpg"],
+    images: ["/images/mezzanine-platform.jpg"],
     features: [
       "Custom column spacing to preserve unobstructed ground-floor workflows",
       "High-load structural beams and bracing",
@@ -459,7 +459,7 @@ export const SEED_PRODUCTS: Product[] = [
       "Precision-built vertical steel filing cabinets with smooth telescopic channels and anti-tilt central locking.",
     description:
       "STELOVA Filing Cabinets keep physical records, contracts, and suspension folders organized and protected. Each drawer runs on heavy-duty telescopic ball-bearing slides and features a centralized lock for convenient single-key security.",
-    images: ["/images/office-storage.jpg"],
+    images: ["/images/filing-cabinet.jpg"],
     features: [
       "Smooth full-extension telescopic ball-bearing drawer slides",
       "Anti-tilt mechanism preventing multiple drawers opening simultaneously",
@@ -530,7 +530,7 @@ export const SEED_PRODUCTS: Product[] = [
       "Ventilated electrical cable trays designed for safe power distribution, earthing continuity, and organized plant wiring.",
     description:
       "STELOVA Electrical Cable Trays safely support low-voltage, high-voltage, and control cables across industrial and commercial buildings. Perforated bases promote airflow and allow straightforward cable tie-downs.",
-    images: ["/images/cable-tray.jpg"],
+    images: ["/images/electrical-cable-tray.jpg"],
     features: [
       "Perforated ventilation slots reduce cable thermal derating",
       "Uniformly punched mounting holes for rapid site installation",
@@ -563,7 +563,7 @@ export const SEED_PRODUCTS: Product[] = [
       "Corrosion-resistant Galvanized Iron (GI) cable trays engineered for long-term durability in indoor and humid environments.",
     description:
       "STELOVA GI Cable Trays are manufactured from galvanized steel sheets or hot-dip galvanized after fabrication for superior rust protection. They deliver reliable, low-maintenance cable support in demanding industrial and semi-outdoor zones.",
-    images: ["/images/cable-tray.jpg"],
+    images: ["/images/gi-cable-tray.jpg"],
     features: [
       "Superior corrosion resistance in humid or coastal industrial zones",
       "Available in pre-galvanized and hot-dip galvanized finishes",
@@ -629,7 +629,7 @@ export const SEED_PRODUCTS: Product[] = [
       "Economical, high-strength Mild Steel (MS) cable trays available in custom powder-coated or painted finishes.",
     description:
       "STELOVA Mild Steel Cable Trays offer a strong, cost-effective cable support solution for indoor industrial and commercial projects. Fabricated with precision bends and available in custom powder-coated or enamel finishes to match facility standards.",
-    images: ["/images/cable-tray.jpg"],
+    images: ["/images/ms-cable-tray.jpg"],
     features: [
       "High mechanical strength and clean dimensional accuracy",
       "Customizable powder-coated or painted finishes for indoor aesthetics",
@@ -664,11 +664,11 @@ export const SEED_CONTENT: SiteContent = {
   aboutHeadline: "Precision Steel Storage Engineering for Modern Warehouses & Industry",
   aboutDescription:
     "STELOVA Storage Enterprises delivers reliable, space-optimizing industrial storage infrastructure. From selective pallet racking and multi-tier mezzanine floors to slotted angle shelving and industrial cable trays, every system is engineered around your facility's load requirements, workflow, and safety standards.",
-  phonePrimary: "+91-8077353177",
-  phoneSecondary: "+91-7988876766",
-  email: "info@stelovastorage.com",
-  whatsappNumber: "918077353177",
-  address: "Industrial Storage & Engineering Hub, Sonipat / NCR, Haryana – 131402, India",
+  phonePrimary: "+91-9891648934",
+  phoneSecondary: "+91-9891513386",
+  email: "stelovastorageenterprises2711@gmail.com",
+  whatsappNumber: "919891513386",
+  address: "House No. 78C, PS DSIDC Sultanpuri Industrial Area, New Delhi – 110041",
   workingHours: "Mon – Sat: 9:00 AM – 6:30 PM",
   faqs: [
     {
