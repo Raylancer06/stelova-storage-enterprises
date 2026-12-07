@@ -187,9 +187,9 @@ export default async function ProductDetailPage({
                   href={whatsappUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="w-full inline-flex items-center justify-center gap-2 border border-[#102C59] text-[#102C59] hover:bg-[#102C59] hover:text-white font-bold text-xs uppercase tracking-wider px-4 py-3 transition-colors"
+                  className="w-full inline-flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#1EBE57] text-white font-bold text-xs uppercase tracking-wider px-4 py-3 transition-colors"
                 >
-                  <MessageCircle className="h-4 w-4 text-[#F5A900]" />
+                  <MessageCircle className="h-4 w-4 fill-white text-white" />
                   <span>Quick WhatsApp Enquiry</span>
                 </a>
               </div>
